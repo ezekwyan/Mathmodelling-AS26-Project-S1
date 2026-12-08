@@ -63,5 +63,5 @@ pandoc report.md -o report.pdf --citeproc --pdf-engine=xelatex
 
 ## Authors
 
-- *Name 1*
-- *Name 2*
+- Lorena Quieroz
+- Yannik Ezekwu
